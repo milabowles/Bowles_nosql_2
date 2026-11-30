@@ -1,0 +1,593 @@
+Підключення до Pinecone...
+Підключення успішне!
+
+Завантаження моделі SPECTER2...
+Пристрій: mps
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Модель завантажено!
+Максимальна кількість токенів: 512
+
+Завантаження датасету...
+Загальна кількість статей: 10000
+
+30 найдовших анотацій:
+       id                                                                                                                             title  abstract_words  abstract_tokens
+0705.3846                                                                                             The SN 1987A Link to Gamma-Ray Bursts             338              478
+0705.0978                             X-ray Timing of PSR J1852+0040 in Kesteven 79: Evidence of Neutron Stars   Weakly Magnetized at Birth             318              499
+0705.4061                                              High energy afterglows and flares from Gamma-Ray Burst by Inverse   Compton emission             314              398
+0705.4343                                                                       A Systematic Study of the Final Masses of Gas Giant Planets             313              362
+0704.2235                                              Swift observations of GRB 060614: an anomalous burst with a well behaved   afterglow             312              408
+0704.2595                                           The Evolution of Dark Matter Halo Properties in Clusters, Filaments,   Sheets and Voids             312              423
+0705.0066                               An Imaging Survey for Extrasolar Planets around 45 Close, Young Stars   with SDI at the VLT and MMT             312              427
+0706.0513                                                    High resolution mid-infrared spectroscopy of ultraluminous infrared   galaxies             312              466
+0704.1315           Observations towards early-type stars in the ESO-POP survey: II --   searches for intermediate and high velocity clouds             311              497
+0704.3925                            Dark matter in the Milky Way, II. the HI gas distribution as a tracer of   the gravitational potential             311              407
+0705.3843                                            Distribution of the very first PopIII stars and their relation to bright   z~6 quasars             310              418
+0705.4139                                                                                      Our Peculiar Motion Away from the Local Void             307              353
+0704.2930 Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine   Transitions : A Pointing Survey Toward Central Regions             306              404
+0705.1045                                      Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices             306              433
+0704.1502  Evolution of Magnetic Fields in Stars Across the Upper Main Sequence:   II. Observed distribution of the magnetic field geometry             305              366
+0705.1895                                                                 CIV 1549 as an Eigenvector 1 Parameter for Active Galactic Nuclei             305              408
+0705.3190                                                               (Co)cyclic (co)homology of bialgebroids: An approach via (co)monads             305              610
+0705.3977                                                                          New flaring of an ultraluminous X-ray source in NGC 1365             305              426
+0706.0810                Lyman Break Galaxies at z~1 and the evolution of the dust attenuation in   star-forming galaxies with the redshift             305              473
+0705.3401                                                                                A model for the Globular Cluster extreme anomalies             304              387
+0705.4290                                                                                             The Gemini Deep Planet Survey -- GDPS             304              431
+0704.1301                                                               IRAS 18317-0757: A Cluster of Embedded Massive Stars and Protostars             303              416
+0704.1816                  Coincident, 100 kpc-scale damped Lyman alpha absorption towards a binary   QSO: how large are galaxies at z ~ 3?             303              412
+0705.3325                      The Color Magnitude Distribution of Field Galaxies to z~3: the evolution   and modeling of the blue sequence             303              446
+0704.1660                                                              The VVDS type-1 AGN sample: The faint end of the luminosity function             302              388
+0706.1089       Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution             302              359
+0706.0563                      The Spitzer c2d Survey of Weak-line T Tauri Stars II: New Constraints on   the Timescale for Planet Building             301              419
+0705.3776                                                                    The photospheric environment of a solar pore with light bridge             300              397
+0705.3966                                              Determination of the Far-Infrared Cosmic Background Using COBE/DIRBE and   WHAM Data             300              391
+0704.1127         Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy             299              356
+
+Середня кількість слів: 307.6
+Максимальна кількість слів: 338
+Максимальна кількість токенів: 610
+Анотацій понад ліміт моделі: 1
+
+Створення fixed-size chunks...
+
+Створення semantic chunks...
+
+Fixed-size chunks: 120
+Semantic chunks: 121
+
+======================================================================
+CHUNKING STATISTICS
+======================================================================
+  Strategy  Chunks  Mean words  Min words  Max words  Total words  Mean tokens  Max tokens  Non-sentence endings  Over token limit
+Fixed-size     120       91.90         59        100        11028       126.63         219                    86                 0
+  Semantic     121       76.26         16        100         9228       106.12         214                     0                 0
+
+Original words: 9228
+Fixed-size processed words: 11028
+Semantic processed words: 9228
+Fixed-size extra words: 1800
+
+======================================================================
+CHUNK EXAMPLES
+======================================================================
+Article: The SN 1987A Link to Gamma-Ray Bursts
+
+FIXED-SIZE
+
+Chunk 0
+Early measurements of SN 1987A indicate a beam/jet (BJ) which hit polar ejecta (PE) to produce the "Mystery Spot" (MS). The SN flash takes an extra 8 d to hit the MS, and this was confirmed at 2e39 ergs/s in the optical at day 8. A ramp in luminosity starting near day 10 indicates particles from the BJ hitting the PE, with the fastest particles traveling at 0.8 c, and an upper limit for the optical luminosity of the MS of 5e40 ergs/s at day 20. The details of SN 1987A strongly suggest that it resulted from a merger of
+
+Chunk 1
+of 5e40 ergs/s at day 20. The details of SN 1987A strongly suggest that it resulted from a merger of 2 stellar cores of a common envelope (CE) binary, i.e. a "double-degenerate" (DD)-initiated SN, and is thus the Rosetta Stone for 99% of MSPs in the non-core-collapsed globular clusters, GRBs, and SNe, including all recent nearby SNe except SN 1986J and the more distant SN 2006gy. Without having to blast through the CE of Sk -69 202, it is likely that the BJ would have caused a full, long-soft gamma-ray burst (lGRB) upon hitting the PE, thus DD can produce
+
+Chunk 2
+that the BJ would have caused a full, long-soft gamma-ray burst (lGRB) upon hitting the PE, thus DD can produce lGRBs. The typical 0.5 deg collimation of a GRB, over the 22 lt-d from SN 1987A to its PE, produces ~100 s of delay, MATCHING the observed delay of the non-prompt parts of lGRBs. Because DD must be the dominant SN mechanism in elliptical galaxies, where only short, hard GRBs (sGRBs) have been observed, DD without CE or PE must also make sGRBs, thus the initial photon spectrum of 99% of ALL GRBs is KNOWN, & neutron star (NS)-NS mergers
+
+SEMANTIC
+
+Chunk 0
+Early measurements of SN 1987A indicate a beam/jet (BJ) which hit polar ejecta (PE) to produce the "Mystery Spot" (MS). The SN flash takes an extra 8 d to hit the MS, and this was confirmed at 2e39 ergs/s in the optical at day 8. A ramp in luminosity starting near day 10 indicates particles from the BJ hitting the PE, with the fastest particles traveling at 0.8 c, and an upper limit for the optical luminosity of the MS of 5e40 ergs/s at day 20.
+
+Chunk 1
+The details of SN 1987A strongly suggest that it resulted from a merger of 2 stellar cores of a common envelope (CE) binary, i.e. a "double-degenerate" (DD)-initiated SN, and is thus the Rosetta Stone for 99% of MSPs in the non-core-collapsed globular clusters, GRBs, and SNe, including all recent nearby SNe except SN 1986J and the more distant SN 2006gy. Without having to blast through the CE of Sk -69 202, it is likely that the BJ would have caused a full, long-soft gamma-ray burst (lGRB) upon hitting the PE, thus DD can produce lGRBs.
+
+Chunk 2
+The typical 0.5 deg collimation of a GRB, over the 22 lt-d from SN 1987A to its PE, produces ~100 s of delay, MATCHING the observed delay of the non-prompt parts of lGRBs. Because DD must be the dominant SN mechanism in elliptical galaxies, where only short, hard GRBs (sGRBs) have been observed, DD without CE or PE must also make sGRBs, thus the initial photon spectrum of 99% of ALL GRBs is KNOWN, & neutron star (NS)-NS mergers may not make GRBs as we know them.
+
+======================================================================
+OVERLAP EXPERIMENT
+======================================================================
+ Overlap  Step  Chunks  Processed words  Repeated words
+       0   100     117             9228               0
+      10    90     120            10128             900
+      20    80     120            11028            1800
+      30    70     130            12228            3000
+      50    50     177            16578            7350
+
+Створення індексу: arxiv-chunks-fixed
+Індекс arxiv-chunks-fixed готовий!
+
+Створення індексу: arxiv-chunks-semantic
+Індекс arxiv-chunks-semantic готовий!
+
+Генерація fixed-size embeddings...
+Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:02<00:02,  2.24s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.67s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.76s/it]
+
+Генерація semantic embeddings...
+Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:01<00:01,  1.19s/it]Batches: 100%|██████████| 2/2 [00:01<00:00,  1.15it/s]Batches: 100%|██████████| 2/2 [00:01<00:00,  1.09it/s]
+
+Fixed embeddings shape: (120, 768)
+Semantic embeddings shape: (121, 768)
+
+Завантаження в arxiv-chunks-fixed...
+arxiv-chunks-fixed:   0%|          | 0/2 [00:00<?, ?batch/s]arxiv-chunks-fixed:  50%|█████     | 1/2 [00:03<00:03,  3.06s/batch]arxiv-chunks-fixed: 100%|██████████| 2/2 [00:03<00:00,  1.63s/batch]arxiv-chunks-fixed: 100%|██████████| 2/2 [00:03<00:00,  1.85s/batch]
+Завантажено чанків: 120
+Векторів в індексі: 120
+
+Завантаження в arxiv-chunks-semantic...
+arxiv-chunks-semantic:   0%|          | 0/2 [00:00<?, ?batch/s]arxiv-chunks-semantic:  50%|█████     | 1/2 [00:02<00:02,  2.40s/batch]arxiv-chunks-semantic: 100%|██████████| 2/2 [00:02<00:00,  1.28s/batch]arxiv-chunks-semantic: 100%|██████████| 2/2 [00:02<00:00,  1.45s/batch]
+Завантажено чанків: 121
+Векторів в індексі: 121
+
+======================================================================
+QUERY: machine learning and neural networks
+======================================================================
+
+FIXED-SIZE SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.777224
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 3.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: them. We have tried to develop an integrated view to explain some problems in the tectonics of Earth and evolution, bio-evolution, and planetary dynamics through U and Th geochemistry. We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.767212
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+ArXiv ID: 0705.1045
+Chunk number: 3.0
+Year: 2007.0
+Category: cond-mat.stat-mech
+Chunk text: behavior and satisfying the scaling laws. The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossove
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.766262
+Title: Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy
+ArXiv ID: 0704.1127
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: and intensity ratio are relatively close to the values observed by UVCS although only isotropic velocity distributions are employed. These density profiles also reproduce the other considered observables with good accuracy. Thus the need for a strong anisotropy of the velocity distribution (i.e. a temperature anisotropy) is not so clear cut as prev
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.760415
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine   Transitions : A Pointing Survey Toward Central Regions
+ArXiv ID: 0704.2930
+Chunk number: 2.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: than those of other infall tracers, indicating that the HCN traces inward motions more frequently. The dV distribution of each HCN hyperfine line for all sources is similar. Moreover the dV values obtained from different HCN hyperfine lines for each source are nearly similar. These may mean that most of starless cores are in similar kinematic state
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.757729
+Title: Probing Inward Motions in Starless Cores Using The HCN J = 1-0 Hyperfine   Transitions : A Pointing Survey Toward Central Regions
+ArXiv ID: 0704.2930
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: We have carried out a survey toward the central regions of 85 starless cores in HCN J = 1-0 to study inward motions in the cores. Sixty-four cores were detected with HCN lines. The infall asymmetry in the HCN spectra is found to be more prevalent, and more prominent than in any other previously used infall tracers such as CS J = 2-1, DCO+ J = 2-1, 
+----------------------------------------------------------------------
+
+SEMANTIC CHUNK SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.784752
+Title: Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy
+ArXiv ID: 0704.1127
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: a temperature anisotropy) is not so clear cut as previous investigations of UVCS data suggested. ...
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.783514
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 3.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to better understand the Earth and planets.
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.777886
+Title: The Evolution of Dark Matter Halo Properties in Clusters, Filaments,   Sheets and Voids
+ArXiv ID: 0704.2595
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: We use a series of N-body simulations of the LCDM cosmology to investigate the redshift evolution since z=1 of the properties and alignment with the large-scale structure of haloes in clusters, filaments, sheets and voids.
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.768029
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 2.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: We also emphasize the influence of U and Th in EZ on the development and evolution of life on Earth. We propose that since the Earth and planets were born in a united solar system, there should be some common mechanisms to create the similarities and differences between them. We have tried to develop an integrated view to explain some problems in t
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.768021
+Title: Lyman Break Galaxies at z~1 and the evolution of the dust attenuation in   star-forming galaxies with the redshift
+ArXiv ID: 0706.0810
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: Finally, we observe a regular decrease of L_TIR / L_FUV from z=0 to z~2 for UV-selected samples.
+----------------------------------------------------------------------
+
+======================================================================
+QUERY: quantum mechanics and physical systems
+======================================================================
+
+FIXED-SIZE SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.796740
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 3.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: them. We have tried to develop an integrated view to explain some problems in the tectonics of Earth and evolution, bio-evolution, and planetary dynamics through U and Th geochemistry. We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.790921
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+ArXiv ID: 0705.1045
+Chunk number: 3.0
+Year: 2007.0
+Category: cond-mat.stat-mech
+Chunk text: behavior and satisfying the scaling laws. The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossove
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.781202
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+ArXiv ID: 0705.1045
+Chunk number: 0.0
+Year: 2007.0
+Category: cond-mat.stat-mech
+Chunk text: We report the conjectures on the three-dimensional (3D) Ising model on simple orthorhombic lattices, together with the details of calculations for a putative exact solution. Two conjectures, an additional rotation in the fourth curled-up dimension and the weight factors on the eigenvectors, are proposed to serve as a boundary condition to deal with
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.779135
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 2.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: and Mars, an EZ can not be formed because of a lack of oxidative volatile components and water. For this reason, a plate tectonic system can not been developed in these planets. We also emphasize the influence of U and Th in EZ on the development and evolution of life on Earth. We propose that since the Earth and planets were born in a united solar
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.759161
+Title: Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy
+ArXiv ID: 0704.1127
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: and intensity ratio are relatively close to the values observed by UVCS although only isotropic velocity distributions are employed. These density profiles also reproduce the other considered observables with good accuracy. Thus the need for a strong anisotropy of the velocity distribution (i.e. a temperature anisotropy) is not so clear cut as prev
+----------------------------------------------------------------------
+
+SEMANTIC CHUNK SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.796979
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 2.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: We also emphasize the influence of U and Th in EZ on the development and evolution of life on Earth. We propose that since the Earth and planets were born in a united solar system, there should be some common mechanisms to create the similarities and differences between them. We have tried to develop an integrated view to explain some problems in t
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.792454
+Title: Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy
+ArXiv ID: 0704.1127
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: a temperature anisotropy) is not so clear cut as previous investigations of UVCS data suggested. ...
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.791750
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 3.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to better understand the Earth and planets.
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.783419
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+ArXiv ID: 0705.1045
+Chunk number: 3.0
+Year: 2007.0
+Category: cond-mat.stat-mech
+Chunk text: The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossover of the exponents from the 3D values to t
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.781183
+Title: (Co)cyclic (co)homology of bialgebroids: An approach via (co)monads
+ArXiv ID: 0705.3190
+Chunk number: 3.0
+Year: 2007.0
+Category: math.KT
+Chunk text: As an application, we compute Hochschild and cyclic homology of a groupoid with coefficients, by tracing it back to the group case. In particular, we obtain explicit expressions for ordinary Hochschild and cyclic homology of a groupoid.
+----------------------------------------------------------------------
+
+======================================================================
+QUERY: mathematical models and numerical simulations
+======================================================================
+
+FIXED-SIZE SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.817589
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+ArXiv ID: 0705.1045
+Chunk number: 3.0
+Year: 2007.0
+Category: cond-mat.stat-mech
+Chunk text: behavior and satisfying the scaling laws. The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossove
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.791512
+Title: Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy
+ArXiv ID: 0704.1127
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: and intensity ratio are relatively close to the values observed by UVCS although only isotropic velocity distributions are employed. These density profiles also reproduce the other considered observables with good accuracy. Thus the need for a strong anisotropy of the velocity distribution (i.e. a temperature anisotropy) is not so clear cut as prev
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.790737
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 3.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: them. We have tried to develop an integrated view to explain some problems in the tectonics of Earth and evolution, bio-evolution, and planetary dynamics through U and Th geochemistry. We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.780345
+Title: A Systematic Study of the Final Masses of Gas Giant Planets
+ArXiv ID: 0705.4343
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: The final mass can be up to the disk mass, when disk viscous evolution occurs faster than disk evaporation. In the outer region, planets capture only tiny amounts of gas within the lifetime of the disk to form Neptune-like planets. We derive analytic formulae for the final masses in the different regions and the locations of the boundaries, which a
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.771581
+Title: A model for the Globular Cluster extreme anomalies
+ArXiv ID: 0705.3401
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: smaller extent if affects the sodium abundance. The model also predicts a large fluorine depletion concomitant with the oxygen depletion, and a further enhancement of the surface helium abundance, which reaches values close to Y=0.5 in the computed models. We stress that, in this tentative explanation, those stars that are primordially O--depleted,
+----------------------------------------------------------------------
+
+SEMANTIC CHUNK SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.814499
+Title: Conjectures on exact solution of three - dimensional (3D) simple orthorhombic Ising lattices
+ArXiv ID: 0705.1045
+Chunk number: 3.0
+Year: 2007.0
+Category: cond-mat.stat-mech
+Chunk text: The cooperative phenomena near the critical point are studied and the results obtained based on the conjectures are compared with those of the approximation methods and the experimental findings. The 3D to 2D crossover phenomenon differs with the 2D to 1D crossover phenomenon and there is a gradual crossover of the exponents from the 3D values to t
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.814270
+Title: Sensitivity of solar off-limb line profiles to electron density   stratification and the velocity distribution anisotropy
+ArXiv ID: 0704.1127
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: a temperature anisotropy) is not so clear cut as previous investigations of UVCS data suggested. ...
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.811121
+Title: Geochemistry of U and Th and its Influence on the Origin and Evolution   of the Crust of Earth and the Biological Evolution
+ArXiv ID: 0706.1089
+Chunk number: 3.0
+Year: 2007.0
+Category: physics.geo-ph
+Chunk text: We believe that a comprehensive exploration on energy sources and their evolution is a good way to build bridges between different disciplines of science in order to better understand the Earth and planets.
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.789152
+Title: The Evolution of Dark Matter Halo Properties in Clusters, Filaments,   Sheets and Voids
+ArXiv ID: 0704.2595
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: We use a series of N-body simulations of the LCDM cosmology to investigate the redshift evolution since z=1 of the properties and alignment with the large-scale structure of haloes in clusters, filaments, sheets and voids.
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.785788
+Title: The Spitzer c2d Survey of Weak-line T Tauri Stars II: New Constraints on   the Timescale for Planet Building
+ArXiv ID: 0706.0563
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: Also, we find that the wTTs disks in our sample exhibit a wide range of properties (SED morphology, inner radius, L_DISK/L*, etc) which bridge the gaps observed between the cTTs and the debris disk regimes.
+----------------------------------------------------------------------
+
+======================================================================
+QUERY: The SN 1987A Link to Gamma-Ray Bursts
+======================================================================
+
+FIXED-SIZE SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.830208
+Title: High energy afterglows and flares from Gamma-Ray Burst by Inverse   Compton emission
+ArXiv ID: 0705.4061
+Chunk number: 1.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: account for some of the flares observed in GRB X-ray light curves. We present model predictions, in particular in terms of GeV vs X-ray behavior, and compare them with other models proposed to explain the origin of flares. We find that if most of the emission occurs when the fireball is in the fast cooling regime, then a substantial GeV emission is
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.825814
+Title: High energy afterglows and flares from Gamma-Ray Burst by Inverse   Compton emission
+ArXiv ID: 0705.4061
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: We perform a detailed study of inverse Compton (IC) emission for a fireball undergoing external shock (ES) in either a uniform or a wind-like interstellar medium, and assess the relative importance of IC and synchrotron emissions. We determine the primary model parameters driving the IC to synchrotron emission ratio in the case of a short duration 
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.818593
+Title: The SN 1987A Link to Gamma-Ray Bursts
+ArXiv ID: 0705.3846
+Chunk number: 2.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: that the BJ would have caused a full, long-soft gamma-ray burst (lGRB) upon hitting the PE, thus DD can produce lGRBs. The typical 0.5 deg collimation of a GRB, over the 22 lt-d from SN 1987A to its PE, produces ~100 s of delay, MATCHING the observed delay of the non-prompt parts of lGRBs. Because DD must be the dominant SN mechanism in elliptical 
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.818137
+Title: Swift observations of GRB 060614: an anomalous burst with a well behaved   afterglow
+ArXiv ID: 0704.2235
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: GRB 060614 is a remarkable GRB observed by Swift with puzzling properties, which challenge current progenitor models. The lack of any bright SN down to very strict limits and the vanishing spectral lags are typical of short GRBs, strikingly at odds with the long (102s) duration of this event. Here we present spectral and temporal analysis of the Sw
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.816998
+Title: The SN 1987A Link to Gamma-Ray Bursts
+ArXiv ID: 0705.3846
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: also make sGRBs, thus the initial photon spectrum of 99% of ALL GRBs is KNOWN, & neutron star (NS)-NS mergers may not make GRBs as we know them. Observations of Ia's strongly suggest that these are also DD, implying another systematic effect in Ia Cosmology, as Ia's will appear to be Ic's when viewed from their DD merger poles, given sufficient mat
+----------------------------------------------------------------------
+
+SEMANTIC CHUNK SEARCH
+----------------------------------------------------------------------
+
+Rank: 1
+Score: 0.833250
+Title: High energy afterglows and flares from Gamma-Ray Burst by Inverse   Compton emission
+ArXiv ID: 0705.4061
+Chunk number: 1.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: We present model predictions, in particular in terms of GeV vs X-ray behavior, and compare them with other models proposed to explain the origin of flares. We find that if most of the emission occurs when the fireball is in the fast cooling regime, then a substantial GeV emission is expected both for a short (standard ES) and a long (DES) duration 
+----------------------------------------------------------------------
+
+Rank: 2
+Score: 0.829388
+Title: High energy afterglows and flares from Gamma-Ray Burst by Inverse   Compton emission
+ArXiv ID: 0705.4061
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: We perform a detailed study of inverse Compton (IC) emission for a fireball undergoing external shock (ES) in either a uniform or a wind-like interstellar medium, and assess the relative importance of IC and synchrotron emissions. We determine the primary model parameters driving the IC to synchrotron emission ratio in the case of a short duration 
+----------------------------------------------------------------------
+
+Rank: 3
+Score: 0.818211
+Title: The SN 1987A Link to Gamma-Ray Bursts
+ArXiv ID: 0705.3846
+Chunk number: 3.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: Observations of Ia's strongly suggest that these are also DD, implying another systematic effect in Ia Cosmology, as Ia's will appear to be Ic's when viewed from their DD merger poles, given sufficient matter above that lost to core- collapse (otherwise it would just beg the question of what ELSE they could possibly be). There is no need to invent 
+----------------------------------------------------------------------
+
+Rank: 4
+Score: 0.817508
+Title: Swift observations of GRB 060614: an anomalous burst with a well behaved   afterglow
+ArXiv ID: 0704.2235
+Chunk number: 0.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: GRB 060614 is a remarkable GRB observed by Swift with puzzling properties, which challenge current progenitor models. The lack of any bright SN down to very strict limits and the vanishing spectral lags are typical of short GRBs, strikingly at odds with the long (102s) duration of this event. Here we present spectral and temporal analysis of the Sw
+----------------------------------------------------------------------
+
+Rank: 5
+Score: 0.817084
+Title: The SN 1987A Link to Gamma-Ray Bursts
+ArXiv ID: 0705.3846
+Chunk number: 1.0
+Year: 2007.0
+Category: astro-ph
+Chunk text: The details of SN 1987A strongly suggest that it resulted from a merger of 2 stellar cores of a common envelope (CE) binary, i.e. a "double-degenerate" (DD)-initiated SN, and is thus the Rosetta Stone for 99% of MSPs in the non-core-collapsed globular clusters, GRBs, and SNe, including all recent nearby SNe except SN 1986J and the more distant SN 2
+----------------------------------------------------------------------
+
+======================================================================
+FINAL SEARCH COMPARISON
+======================================================================
+                                        Query  Fixed mean score  Semantic mean score  Fixed unique papers  Semantic unique papers  Common papers
+         machine learning and neural networks          0.765768             0.776440                    4                       4              2
+       quantum mechanics and physical systems          0.781432             0.789157                    3                       4              3
+mathematical models and numerical simulations          0.790353             0.802966                    5                       5              3
+        The SN 1987A Link to Gamma-Ray Bursts          0.821950             0.823088                    3                       3              3
+
+======================================================================
+FINAL RESULTS
+======================================================================
+Articles: 30
+Fixed-size chunks: 120
+Semantic chunks: 121
+Vector dimension: 768
+Fixed index: arxiv-chunks-fixed
+Semantic index: arxiv-chunks-semantic
+Test queries: 4
+
+Результати збережено в results/
+Chunking та пошук завершено!

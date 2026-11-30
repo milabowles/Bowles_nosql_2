@@ -1,0 +1,312 @@
+Підключення до Pinecone...
+Підключення успішне!
+Кількість векторів: 10000
+
+Завантаження моделі SPECTER2...
+Пристрій: mps
+No sentence-transformers model found with name allenai/specter2_base. Creating a new one with mean pooling.
+Модель завантажено!
+
+Кількість статей: 10000
+Форма матриці: (10000, 768)
+Середня норма: 1.000000
+Вектори нормалізовані: True
+
+======================================================================
+ЧИСТИЙ СЕМАНТИЧНИЙ ПОШУК
+======================================================================
+Запит: teaching machines to recognize objects in pictures
+
+Результат #1
+ID: paper_378
+Score: 0.829287
+Title: Capturing knots in polymers
+Category: cond-mat.soft
+Year: 2007.0
+Abstract: This paper visualizes a knot reduction algorithm...
+----------------------------------------------------------------------
+
+Результат #2
+ID: paper_3350
+Score: 0.826051
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det
+Year: 2007.0
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the smart sensor one. Then, the links between the physical world and the symbolic one are introduced. The creation of symbols is proposed within the frame of the pretopology theory. In order to adapt the sensor to the measuremen...
+----------------------------------------------------------------------
+
+Результат #3
+ID: paper_4115
+Score: 0.825361
+Title: The Mathematics
+Category: math.HO
+Year: 2007.0
+Abstract: This is an essay that considering the knowledge structure and language of a different nature, attempts to build on an explanation of the object of study and characteristics of the mathematical science. We end up with a learning cycle of mathematics and a paradigm for education, namely Learn to struc...
+----------------------------------------------------------------------
+
+Результат #4
+ID: paper_610
+Score: 0.817870
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph
+Year: 2007.0
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal dynamics of surface optical activity in the laser welding process. In this arti...
+----------------------------------------------------------------------
+
+Результат #5
+ID: paper_3181
+Score: 0.814104
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD
+Year: 2007.0
+Abstract: We describe a novel, interdisciplinary, computational methods course that uses Python and associated numerical and visualization libraries to enable students to implement simulations for a number of different course modules. Problems in complex networks, biomechanics, pattern formation, and gene reg...
+----------------------------------------------------------------------
+
+======================================================================
+ПРИКЛАД A: НОВІ СТАТТІ
+======================================================================
+Запит: reinforcement learning
+Рік: від 2021 до 2026
+Категорія: cs.LG
+Статей не знайдено.
+
+======================================================================
+ПРИКЛАД B: СТАТТІ ДО 2015 РОКУ
+======================================================================
+Запит: reinforcement learning
+Категорія: будь-яка
+
+Результат #1
+ID: paper_8966
+Score: 0.845450
+Title: Multi-Agent Modeling Using Intelligent Agents in the Game of Lerpa
+Category: cs.MA
+Year: 2007.0
+Abstract: Game theory has many limitations implicit in its application. By utilizing multiagent modeling, it is possible to solve a number of problems that are unsolvable using traditional game theory. In this paper reinforcement learning is applied to neural networks to create intelligent agents...
+----------------------------------------------------------------------
+
+Результат #2
+ID: paper_2535
+Score: 0.818980
+Title: Introduction to Phase Transitions in Random Optimization Problems
+Category: cond-mat.stat-mech
+Year: 2007.0
+Abstract: Notes of the lectures delivered in Les Houches during the Summer School on Complex Systems (July 2006)....
+----------------------------------------------------------------------
+
+Результат #3
+ID: paper_984
+Score: 0.810325
+Title: Architecture for Pseudo Acausal Evolvable Embedded Systems
+Category: cs.NE
+Year: 2007.0
+Abstract: Advances in semiconductor technology are contributing to the increasing complexity in the design of embedded systems. Architectures with novel techniques such as evolvable nature and autonomous behavior have engrossed lot of attention. This paper demonstrates conceptually evolvable embedded systems ...
+----------------------------------------------------------------------
+
+Результат #4
+ID: paper_2138
+Score: 0.801744
+Title: Why only few are so successful ?
+Category: physics.pop-ph
+Year: 2007.0
+Abstract: In many professons employees are rewarded according to their relative performance. Corresponding economy can be modeled by taking $N$ independent agents who gain from the market with a rate which depends on their current gain. We argue that this simple realistic rate generates a scale free distribut...
+----------------------------------------------------------------------
+
+Результат #5
+ID: paper_4893
+Score: 0.801108
+Title: Opinion Dynamics and Sociophysics
+Category: physics.soc-ph
+Year: 2007.0
+Abstract: No abstract given. Contents:   I. Definition and Introduction   II. Schelling Model   III. Opinion Dynamics   IV. Languages, Hierarchies and Football   V. Future Directions...
+----------------------------------------------------------------------
+
+======================================================================
+ПОРІВНЯННЯ ФІЛЬТРІВ
+======================================================================
+Результатів A: 0
+Результатів B: 5
+Спільних статей: 0
+Середній score B: 0.815521
+
+Фільтр A обмежує пошук новими статтями категорії cs.LG.
+Фільтр B дозволяє знаходити старі статті будь-якої категорії.
+Увага: у підмножині датасету можуть бути відсутні статті, що відповідають фільтру A.
+
+======================================================================
+ЛОКАЛЬНЕ ПОРІВНЯННЯ МЕТРИК
+======================================================================
+Запит: teaching machines to recognize objects in pictures
+
+======================================================================
+COSINE SIMILARITY
+======================================================================
+
+Результат #1
+ID: paper_378
+Score: 0.829367
+Title: Capturing knots in polymers
+Category: cond-mat.soft
+Year: 2007
+Abstract: This paper visualizes a knot reduction algorithm...
+----------------------------------------------------------------------
+
+Результат #2
+ID: paper_3350
+Score: 0.826006
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det
+Year: 2007
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the smart sensor one. Then, the links between the physical world and the symbolic one are introduced. The creation of symbols is proposed within the frame of the pretopology theory. In order to adapt the sensor to the measuremen...
+----------------------------------------------------------------------
+
+Результат #3
+ID: paper_4115
+Score: 0.825377
+Title: The Mathematics
+Category: math.HO
+Year: 2007
+Abstract: This is an essay that considering the knowledge structure and language of a different nature, attempts to build on an explanation of the object of study and characteristics of the mathematical science. We end up with a learning cycle of mathematics and a paradigm for education, namely Learn to struc...
+----------------------------------------------------------------------
+
+Результат #4
+ID: paper_610
+Score: 0.818052
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph
+Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal dynamics of surface optical activity in the laser welding process. In this arti...
+----------------------------------------------------------------------
+
+Результат #5
+ID: paper_3181
+Score: 0.814229
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD
+Year: 2007
+Abstract: We describe a novel, interdisciplinary, computational methods course that uses Python and associated numerical and visualization libraries to enable students to implement simulations for a number of different course modules. Problems in complex networks, biomechanics, pattern formation, and gene reg...
+----------------------------------------------------------------------
+
+======================================================================
+DOT PRODUCT
+======================================================================
+
+Результат #1
+ID: paper_378
+Score: 0.829367
+Title: Capturing knots in polymers
+Category: cond-mat.soft
+Year: 2007
+Abstract: This paper visualizes a knot reduction algorithm...
+----------------------------------------------------------------------
+
+Результат #2
+ID: paper_3350
+Score: 0.826006
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det
+Year: 2007
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the smart sensor one. Then, the links between the physical world and the symbolic one are introduced. The creation of symbols is proposed within the frame of the pretopology theory. In order to adapt the sensor to the measuremen...
+----------------------------------------------------------------------
+
+Результат #3
+ID: paper_4115
+Score: 0.825377
+Title: The Mathematics
+Category: math.HO
+Year: 2007
+Abstract: This is an essay that considering the knowledge structure and language of a different nature, attempts to build on an explanation of the object of study and characteristics of the mathematical science. We end up with a learning cycle of mathematics and a paradigm for education, namely Learn to struc...
+----------------------------------------------------------------------
+
+Результат #4
+ID: paper_610
+Score: 0.818052
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph
+Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal dynamics of surface optical activity in the laser welding process. In this arti...
+----------------------------------------------------------------------
+
+Результат #5
+ID: paper_3181
+Score: 0.814229
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD
+Year: 2007
+Abstract: We describe a novel, interdisciplinary, computational methods course that uses Python and associated numerical and visualization libraries to enable students to implement simulations for a number of different course modules. Problems in complex networks, biomechanics, pattern formation, and gene reg...
+----------------------------------------------------------------------
+
+======================================================================
+L2-DISTANCE
+======================================================================
+
+Результат #1
+ID: paper_378
+Score: 0.584180
+Title: Capturing knots in polymers
+Category: cond-mat.soft
+Year: 2007
+Abstract: This paper visualizes a knot reduction algorithm...
+----------------------------------------------------------------------
+
+Результат #2
+ID: paper_3350
+Score: 0.589906
+Title: Symbolic sensors : one solution to the numerical-symbolic interface
+Category: physics.ins-det
+Year: 2007
+Abstract: This paper introduces the concept of symbolic sensor as an extension of the smart sensor one. Then, the links between the physical world and the symbolic one are introduced. The creation of symbols is proposed within the frame of the pretopology theory. In order to adapt the sensor to the measuremen...
+----------------------------------------------------------------------
+
+Результат #3
+ID: paper_4115
+Score: 0.590970
+Title: The Mathematics
+Category: math.HO
+Year: 2007
+Abstract: This is an essay that considering the knowledge structure and language of a different nature, attempts to build on an explanation of the object of study and characteristics of the mathematical science. We end up with a learning cycle of mathematics and a paradigm for education, namely Learn to struc...
+----------------------------------------------------------------------
+
+Результат #4
+ID: paper_610
+Score: 0.603239
+Title: Modeling the field of laser welding melt pool by RBFNN
+Category: physics.comp-ph
+Year: 2007
+Abstract: Efficient control of a laser welding process requires the reliable prediction of process behavior. A statistical method of field modeling, based on normalized RBFNN, can be successfully used to predict the spatiotemporal dynamics of surface optical activity in the laser welding process. In this arti...
+----------------------------------------------------------------------
+
+Результат #5
+ID: paper_3181
+Score: 0.609542
+Title: Python for Education: Computational Methods for Nonlinear Systems
+Category: nlin.CD
+Year: 2007
+Abstract: We describe a novel, interdisciplinary, computational methods course that uses Python and associated numerical and visualization libraries to enable students to implement simulations for a number of different course modules. Problems in complex networks, biomechanics, pattern formation, and gene reg...
+----------------------------------------------------------------------
+
+======================================================================
+ПОРІВНЯННЯ ТОП-5
+======================================================================
+ Rank  Cosine ID     Dot ID      L2 ID   Cosine      Dot       L2
+    1  paper_378  paper_378  paper_378 0.829367 0.829367 0.584180
+    2 paper_3350 paper_3350 paper_3350 0.826006 0.826006 0.589906
+    3 paper_4115 paper_4115 paper_4115 0.825377 0.825377 0.590970
+    4  paper_610  paper_610  paper_610 0.818052 0.818052 0.603239
+    5 paper_3181 paper_3181 paper_3181 0.814229 0.814229 0.609542
+
+Cosine і Dot: однаковий порядок: True
+Cosine і L2: однаковий порядок: True
+Спільних статей Cosine і Dot: 5
+Спільних статей Cosine і L2: 5
+Максимальна різниця Cosine і Dot: 1.1214126838243743e-07
+
+======================================================================
+PINECONE VS LOCAL COSINE
+======================================================================
+Pinecone Top-5: ['paper_378', 'paper_3350', 'paper_4115', 'paper_610', 'paper_3181']
+Local Top-5: ['paper_378', 'paper_3350', 'paper_4115', 'paper_610', 'paper_3181']
+Спільних статей: 5/5
+Однаковий порядок: True
+
+Пошук та порівняння завершено!

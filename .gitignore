@@ -1,0 +1,16 @@
+.env
+.venv/
+
+arxiv.zip
+arxiv-metadata-oai-snapshot.json
+__pycache__/
+Terminal Saved Output.txt
+
+.env
+.venv/
+data/
+embeddings/
+__pycache__/
+*.save
+arxiv.zip
+arxiv-metadata-oai-snapshot.json

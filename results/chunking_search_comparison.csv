@@ -1,0 +1,5 @@
+Query,Fixed mean score,Semantic mean score,Fixed unique papers,Semantic unique papers,Common papers
+machine learning and neural networks,0.765768,0.77644,4,4,2
+quantum mechanics and physical systems,0.781432,0.789157,3,4,3
+mathematical models and numerical simulations,0.790353,0.802966,5,5,3
+The SN 1987A Link to Gamma-Ray Bursts,0.82195,0.823088,3,3,3

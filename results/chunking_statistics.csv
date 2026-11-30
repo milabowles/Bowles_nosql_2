@@ -1,0 +1,3 @@
+Strategy,Chunks,Mean words,Min words,Max words,Total words,Mean tokens,Max tokens,Non-sentence endings,Over token limit
+Fixed-size,120,91.9,59,100,11028,126.63,219,86,0
+Semantic,121,76.26,16,100,9228,106.12,214,0,0
